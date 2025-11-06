@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.tab-button {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #64748b;
+  cursor: pointer;
+  padding: 8px 16px;
+  margin: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.tab-button:hover {
+  color: #1e40af;
+}
+
+.active {
+  color: #1e40af;
+  border-bottom: 2px solid #1e40af;
+}
+
